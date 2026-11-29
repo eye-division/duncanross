@@ -42,10 +42,9 @@ images:
     image_description: DR/A64 View 2
   - image_path: /uploads/img-9544.jpg
     image_title: 'DR/J16 Dark Terra-sigillata Bowl. (Spinning Bowl). '
-    image_description: >2-
+    image_description: |2-
        Gently spins to emphasise the movement around the form. Height: 10 cm.
-      Mottled interior. 
-      Price £450.00
+      Mottled interior.  Price £450.00
   - image_path: /uploads/img-9545.jpg
     image_title: DR/J16 View 2.
     image_description: DR/J16 View 2.
@@ -58,19 +57,17 @@ images:
     image_title: DR/R25 View 2
     image_description: DR/R25 View 2
   - image_path: /uploads/img-9660.jpg
-    image_title: DR/R1 Terra-sigillata Bowl.
-    image_description: 'DR/R1 Terra-sigillata Bowl. Height: 17.5 cm. Mottled
-      interior. Price: £850.00'
+    image_title: DR/R1 Terra-sigillata Bowl. SOLD
+    image_description: 'DR/R1 Terra-sigillata Bowl. Height: 17.5 cm. Mottled interior. '
   - image_path: /uploads/img-9661.jpg
-    image_title: DR/R1 Terra-sigillata Bowl. View 2
+    image_title: DR/R1 Terra-sigillata Bowl. View 2 SOLD
     image_description: DR/R1 Terra-sigillata Bowl. View 2
   - image_path: /uploads/img-9675.jpg
-    image_title: ' DR/H12 Terra-sigillata Bowl.'
-    image_description: 'DR/H12 Terra-sigillata Bowl. Height: 10.5 cm. Mottled
-      interior. Price: £400.00'
+    image_title: ' DR/H12 Terra-sigillata Bowl. SOLD'
+    image_description: 'DR/H12 Terra-sigillata Bowl. Height: 10.5 cm. Mottled interior. SOLD'
   - image_path: /uploads/img-9674.jpg
-    image_title: DR/H12 View 2
-    image_description: DR/H12 View 2
+    image_title: DR/H12 View 2 SOLD
+    image_description: DR/H12 View 2 SOLD
   - image_path: /uploads/img-9558-2.jpg
     image_title: DR/S7 Terra-sigillata Bowl.
     image_description: 'DR/S7 Terra-sigillata Bowl. Height: 19 cm. Mottled interior.
