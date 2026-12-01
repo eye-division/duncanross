@@ -1,9 +1,10 @@
 ---
 title: Work for Sale
 description_markdown: >-
-  I established my studio workshop in Farnham in 1988. Over the years  of making
-  I have kept a number of pieces for my personal collection and as a source of
-  reference. A selection of these is now offered for sale.
+  I set up my studio workshop in Farnham in 1988. Over the years  of making I
+  have kept a number of pieces for my personal collection and as a source of
+  reference. A selection of these is now offered for sale. Please click the
+  thumbnails for details and prices.
 
 
   &nbsp;
